@@ -1,4 +1,4 @@
-Any code in the [examples repository](https://github.com/odin-lang/examples) should follow these conventions. Do as you please within your own code.
+Any code in the [examples repository](https://github.com/odin-lang/examples) should follow these conventions.
 
 ## Naming convention
 
