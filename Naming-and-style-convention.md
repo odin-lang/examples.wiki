@@ -1,5 +1,7 @@
 Any code that goes into the [examples repository](https://github.com/odin-lang/examples) should follow these conventions.
 
+> Exceptions: If you are making a 1:1 port of an example from another language, then it sometimes makes sense to go against the naming conventions.
+
 ## Naming convention
 
 In general, Ada_Case for types and snake_case for values
