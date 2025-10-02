@@ -1,4 +1,4 @@
-Any code in the [examples repository](https://github.com/odin-lang/examples) should follow these conventions.
+Any code that goes into the [examples repository](https://github.com/odin-lang/examples) should follow these conventions.
 
 ## Naming convention
 
@@ -15,7 +15,14 @@ In general, Ada_Case for types and snake_case for values
 
 ## Style convention
 
-### Use tabs for indentation
+### Compile cleanly with flags `-vet -strict-style -vet-tabs -disallow-do -warnings-as-errors`
+
+Checks for things such as:
+- Unused variables
+- Shadowing
+- That you use tabs for indentation
+
+And much more. See `odin build -help` for a description of each flag.
 
 ### Opening brace at end-of-line
 
