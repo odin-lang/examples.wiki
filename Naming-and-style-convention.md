@@ -85,3 +85,8 @@ cam.position = { 50, 50, 10 }
 cam.offset = {10, 20 }
 cam.zoom = 2
 ```
+
+
+### Write `val: int` and `val := 5`
+
+Not `val : int` or `val:= 5` or `val: = 5`
