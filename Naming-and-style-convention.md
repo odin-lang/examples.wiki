@@ -19,7 +19,7 @@ In general, Ada_Case for types and snake_case for values
 
 ### Compile cleanly with flags `-vet -strict-style -vet-tabs -disallow-do -warnings-as-errors`
 
-Checks for things such as:
+These flags check for things such as:
 - Unused variables
 - Shadowing
 - That you use tabs for indentation
