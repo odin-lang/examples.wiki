@@ -56,3 +56,23 @@ Not this:
 ```odin
 sound: Sound = load_sound(filename)
 ```
+
+
+### Use initializers when possible
+
+Do this:
+```odin
+cam := Camera {
+	position = { 50, 50, 10 },
+	offset = {10, 20 },
+	zoom = 2,
+}
+```
+
+Not this:
+```odin
+cam: Camera
+cam.position = { 50, 50, 10 }
+cam.offset = {10, 20 }
+cam.zoom = 2
+```
