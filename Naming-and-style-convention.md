@@ -36,7 +36,7 @@ Some_Type :: struct {
 }
 ```
 
-### Prefer `val := Some_Type {}` over `val: Some_Type = {}`
+### Prefer `val := Some_Type {` over `val: Some_Type = {`
 
 Example, do this:
 ```odin
