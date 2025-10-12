@@ -66,6 +66,9 @@ Not this:
 sound: Sound = load_sound(filename)
 ```
 
+> There are times when being explicit about the type can be helpful. But only do that if it really helps the example somehow.
+>
+> Also, when creating a union and setting it to a specific variant on a single line, then you need to do `var: Some_Union = Some_Union_Variant {}`
 
 ### Use initializers when possible
 
@@ -90,3 +93,15 @@ cam.zoom = 2
 ### Write `val: int` and `val := 5`
 
 Not `val : int` or `val:= 5` or `val: = 5`
+
+
+### Use tabs for indentation, but use spaces for alignment:
+
+In this example, note how we use tabs for the indentation of the line starting with `fmt`. But not that we use spaces to align `is: f32...`. We use spaces for alignment so that it is the same for everyone.
+
+```
+some_proc :: proc(a: int, lot: f32, of: string, parameters: f64,
+                  is: f32, fun: string) {
+	fmt.println(fun)
+}
+```
