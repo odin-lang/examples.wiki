@@ -105,3 +105,22 @@ some_proc :: proc(a: int, lot: f32, of: string, parameters: f64,
 	fmt.println(fun)
 }
 ```
+
+Image where you can see the spaces and tabs:
+<img width="1125" height="192" alt="image" src="https://github.com/user-attachments/assets/28ed0769-db1d-423b-a5bb-493cd69d71d0" />
+
+If the proc in the example above is nested, then things are a bit more complex:
+```
+main :: proc {
+	some_proc :: proc(a: int, lot: f32, of: string, parameters: f64,
+	                  is: f32, fun: string) {
+		fmt.println(fun)
+	}
+	
+	some_proc(0, 0, "hello", 0, 0, "hello")
+}
+```
+See this image for how the tabs and spaces look:
+<img width="1207" height="353" alt="image" src="https://github.com/user-attachments/assets/ea3d2141-c24a-4715-885a-15ada5f97922" />
+
+Note how the line that uses alignment spaces has tabs and spaces mixed on a single line.
