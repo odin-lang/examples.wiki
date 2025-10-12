@@ -97,7 +97,7 @@ Not `val : int` or `val:= 5` or `val: = 5`
 
 ### Use tabs for indentation, but use spaces for alignment
 
-In this example, note how we use tabs for the indentation of the line starting with `fmt`. But not that we use spaces to align `is: f32...`. We use spaces for alignment so that it is the same for everyone.
+In this example, we use tabs for the indentation of the line starting with `fmt`. But we use spaces to align `is: f32...`. We use spaces for the alignment so that it is the same for everyone. Otherwise `a: int` and `is: f32` won't align unless other people have the same tab size as you.
 
 ```
 some_proc :: proc(a: int, lot: f32, of: string, parameters: f64,
