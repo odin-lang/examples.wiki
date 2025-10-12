@@ -95,7 +95,7 @@ cam.zoom = 2
 Not `val : int` or `val:= 5` or `val: = 5`
 
 
-### Use tabs for indentation, but use spaces for alignment:
+### Use tabs for indentation, but use spaces for alignment
 
 In this example, note how we use tabs for the indentation of the line starting with `fmt`. But not that we use spaces to align `is: f32...`. We use spaces for alignment so that it is the same for everyone.
 
