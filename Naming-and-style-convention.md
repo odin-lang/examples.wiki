@@ -94,6 +94,9 @@ cam.zoom = 2
 
 Not `val : int` or `val:= 5` or `val: = 5`
 
+### Don't overuse defer
+
+Use defer when there are multiple ways to leave a scope and you need to run some code regardless of which path is taken. Do not use it if there is only one way to leave a scope. Defer has a cost: The code is no longer linear, therefore harder to read.
 
 ### Use tabs for indentation, but use spaces for alignment
 
